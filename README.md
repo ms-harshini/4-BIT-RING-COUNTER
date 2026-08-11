@@ -1,0 +1,2 @@
+# 4-BIT-RING-COUNTER
+4-BIT RING COUNTER Verilog Project
